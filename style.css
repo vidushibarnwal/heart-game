@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #3a0ca3, #7209b7, #f72585);
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+
+.game-container {
+  text-align: center;
+}
+
+.title {
+  color: white;
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  text-shadow: 0 0 15px #fff, 0 0 30px #ff4d6d;
+}
+
+canvas {
+  border-radius: 20px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 30px rgba(255,255,255,0.4);
+}
+
+@keyframes shake {
+  0% { transform: translate(0); }
+  25% { transform: translate(4px, -4px); }
+  50% { transform: translate(-4px, 4px); }
+  75% { transform: translate(4px, 4px); }
+  100% { transform: translate(0); }
+}
+
+.shake {
+  animation: shake 0.3s;
+}
